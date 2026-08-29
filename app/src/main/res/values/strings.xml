@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Charge Alarm</string>
+    <string name="threshold_label">Alarm at: %1$d%%</string>
+    <string name="start_monitoring">Start monitoring</string>
+    <string name="stop_monitoring">Stop monitoring</string>
+    <string name="status_idle">Not running</string>
+    <string name="status_running">Running \u2014 watching for %1$d%%</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="monitoring_text">Watching battery \u2014 alarm set at %1$d%%</string>
+    <string name="alarm_title">Battery at your limit</string>
+    <string name="alarm_text">Battery is at %1$d%% \u2014 unplug your charger</string>
+</resources>
